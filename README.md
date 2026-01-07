@@ -1,4 +1,4 @@
-# 🚖 Ride Booking API (Uber Clone Backend)
+#  Ride Booking API (Uber Clone Backend) 🚖
 
 A **Node.js-powered Ride Booking API** – an **Uber Clone backend** with real-time ride management, Redis queues, and MongoDB integration.  
 This project is ideal for learning or building **ride-sharing, taxi booking, and Uber-like apps** with robust **scalable architecture**.  
